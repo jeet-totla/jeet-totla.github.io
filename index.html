@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jeet Totla</title>
+<meta name="claude:search" content="Personal portfolio website of Jeet Totla, a student founder. A scroll-driven 3D journey: a glowing cosmic tree circled by neon light-trail rings, a zoom into its trunk for an introduction and the countries lived in, then a climb past one branch per company, internship, award and study term from 2021 to 2026. Dark, cinematic, interactive resume and CV site.">
+<meta name="description" content="Jeet Totla builds companies and AI products. Climb the tree to see six years of work across seven countries.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Hanken+Grotesk:wght@300..700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header id="top">
+  <a class="me" href="#hero">Jeet Totla</a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section id="hero">
+  <div class="pin">
+    <h1 aria-label="Jeet Totla"><span class="l" aria-hidden="true">Jeet</span><span class="r" aria-hidden="true">Totla</span></h1>
+    <div class="lede">
+      <p>I build companies and AI products, and I’ve done it from seven countries so far.</p>
+      <p class="go"><a class="btn" href="#about">Step inside the tree</a><a class="quiet" href="#y2026" data-y="2026">Skip to 2026</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="intro">
+    <h2>A tree keeps its history on the inside.</h2>
+    <div>
+      <p class="big">I’m a student founder. I study management and technology at TETR College of Business, where the campus moves to a new country every term and each term ends with a real venture.</p>
+      <p>So far that has meant co-founding three companies, and working in 17 internships and roles around them: venture capital firms, AI startups, a Gulf capital advisory, National Geographic. I like the first hundred days of anything, when there is no playbook and the fastest way to learn is to ship.</p>
+    </div>
+  </div>
+
+  <div class="lands" id="countries">
+    <div class="disc"><svg id="rings" viewBox="-200 -200 400 400" role="img" aria-label="Cross-section of a tree trunk with one glowing ring for each country"></svg></div>
+    <div class="rows">
+      <h2>Seven countries, one ring each</h2>
+      <ol id="lands"></ol>
+      <p class="next">Next terms: Argentina, then Spain.</p>
+    </div>
+  </div>
+
+  <div class="strands">
+    <h2>What the work has been about</h2>
+    <p class="sub">Pick any name to fly to its branch.</p>
+    <div id="strands"></div>
+  </div>
+</section>
+
+<section id="experience" aria-label="Experience, 2021 to 2026"><div id="stage"></div></section>
+
+<section id="contact">
+  <div class="end">
+    <h2>That’s six rings. The next one is open.</h2>
+    <p class="big">If you’re building something early, hiring for it or funding it, I’d like to hear about it.</p>
+    <p><a class="mail" href="mailto:jeettotla@gmail.com">jeettotla@gmail.com</a></p>
+    <footer>
+      <a href="https://www.linkedin.com/in/jeettotla">LinkedIn</a>
+      <a href="https://x.com/JeetTotla">X</a>
+      <a href="https://github.com/jeet-totla">GitHub</a>
+      <a href="#hero">Back to the roots</a>
+    </footer>
+  </div>
+</section>
+</main>
+
+<nav id="rail" aria-label="Jump to a year"></nav>
+<script type="module" src="main.js"></script>
+</body>
+</html>
