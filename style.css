@@ -27,12 +27,14 @@ main{position:relative}
 
 #hero{height:300vh}
 .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:clip}
+.pin::after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,rgba(4,2,5,.72));opacity:calc(1 - var(--z,0)*3)}
+.lede{z-index:1}
 h1 span{position:absolute;bottom:21vh;font-size:clamp(60px,11.7vw,230px);line-height:.8;letter-spacing:-.045em;font-weight:640;
  text-shadow:0 0 60px rgba(4,2,5,.75);opacity:calc(1 - var(--z,0)*1.5)}
 h1 .l{right:calc(50% + 5.2vw);transform:translateX(calc(var(--z,0)*-60vw)) scale(calc(1 + var(--z,0)*1.6));transform-origin:right bottom}
 h1 .r{left:calc(50% + 5.2vw);transform:translateX(calc(var(--z,0)*60vw)) scale(calc(1 + var(--z,0)*1.6));transform-origin:left bottom}
 .lede{position:absolute;inset:auto clamp(16px,3vw,40px) clamp(20px,4.5vh,44px);display:flex;justify-content:space-between;align-items:end;gap:24px;opacity:calc(1 - var(--z,0)*3)}
-.lede>p:first-child{font-size:var(--s3);line-height:1.4;max-width:25em;text-shadow:0 0 18px #040205,0 0 6px #040205}
+.say{display:grid;gap:8px;font-size:clamp(16px,1.35vw,20px);line-height:1.4;max-width:38em;text-shadow:0 0 18px #040205,0 0 6px #040205}
 .go{display:flex;gap:22px;align-items:center;flex:none}
 .btn{display:inline-block;padding:13px 22px;border-radius:99px;background:var(--ink);color:#140a0c;font-weight:600;text-decoration:none;box-shadow:0 0 44px rgba(255,150,90,.5)}
 .btn:hover{background:var(--amber)}
@@ -129,6 +131,7 @@ html.flat{scroll-behavior:auto}
  .card{-webkit-backdrop-filter:none;backdrop-filter:none;background-color:rgba(12,6,12,.84)}
  footer a:last-child{margin-left:0}
 }
+@media(min-width:561px) and (max-width:800px){h1 span{bottom:max(230px,31vh)}}
 @media(max-width:560px){
  h1 span{font-size:25vw;bottom:auto}
  h1 .l{right:auto;left:14px;bottom:43vh;transform-origin:left bottom}h1 .r{left:auto;right:14px;bottom:33vh;transform-origin:right bottom}
